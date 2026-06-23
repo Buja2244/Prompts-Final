@@ -19,7 +19,7 @@ Facilitar la creación de currículums optimizados mediante el uso de IA, ayudan
 * Google Gemini API
 * python-dotenv
 * JSON
-* Expresiones regulares (Regex)
+* SixthAI
 
 ---
 
@@ -141,18 +141,6 @@ Estas configuraciones permiten obtener respuestas consistentes y estructuradas, 
 * Profesionales que desean mejorar la presentación de su experiencia.
 * Personas que buscan optimizar sus postulaciones laborales.
 * Usuarios sin experiencia previa en redacción de currículums.
-
----
-
-## Posibles Mejoras Futuras
-
-* Exportación a PDF.
-* Descarga automática del CV.
-* Múltiples plantillas de diseño.
-* Análisis ATS (Applicant Tracking System).
-* Generación de cartas de presentación.
-* Integración con LinkedIn.
-* Soporte multilenguaje.
 
 ---
 
